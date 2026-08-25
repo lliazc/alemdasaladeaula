@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c782dpkaeb31"
+path="res://.godot/imported/Aviso sonoro de censura piii - Blog do Esmael TV (youtube).mp3-7f4a3897405acd97bf913b8d049b5fbb.mp3str"
+
+[deps]
+
+source_file="res://mp3/Aviso sonoro de censura piii - Blog do Esmael TV (youtube).mp3"
+dest_files=["res://.godot/imported/Aviso sonoro de censura piii - Blog do Esmael TV (youtube).mp3-7f4a3897405acd97bf913b8d049b5fbb.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

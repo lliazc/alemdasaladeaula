@@ -1,0 +1,180 @@
+[gd_scene format=3 uid="uid://bm24s2nxiay7q"]
+
+[ext_resource type="Script" uid="uid://b45c0y2o4q5yb" path="res://script/control.gd" id="1_4i52b"]
+[ext_resource type="Texture2D" uid="uid://cuey38k8xxudj" path="res://img/12 Sem Título_20260813110713.png" id="1_iopmg"]
+[ext_resource type="Texture2D" uid="uid://dhro32qyk8rgb" path="res://img/12 Sem Título_20260813105134.png" id="1_wlm7w"]
+[ext_resource type="Texture2D" uid="uid://dhgfbcnpgakvs" path="res://img/12 Sem Título_20260813105142.png" id="2_d5484"]
+[ext_resource type="Texture2D" uid="uid://dbnv0hrsagku7" path="res://img/12 Sem Título_20260813105058.png" id="3_blxpa"]
+[ext_resource type="Texture2D" uid="uid://d1b2l8sb4ajor" path="res://img/12 Sem Título_20260813105112.png" id="4_56lgo"]
+[ext_resource type="Texture2D" uid="uid://bq7htnapr840p" path="res://img/12 Sem Título_20260813105122.png" id="5_gokwb"]
+[ext_resource type="Texture2D" uid="uid://dc46dk50rajqf" path="res://img/13 Sem Título_20260813145247.png" id="8_blxpa"]
+[ext_resource type="Texture2D" uid="uid://e6cw6ohcary5" path="res://img/13 Sem Título_20260813145253.png" id="9_56lgo"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_3odtm"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_wlm7w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_d5484")
+}],
+"loop": 1,
+"name": &"bravo",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_blxpa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_56lgo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_gokwb")
+}],
+"loop": 1,
+"name": &"neutro",
+"speed": 5.0
+}]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_v7fqu"]
+bg_color = Color(1, 0, 0.2666664, 0.42352942)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+shadow_color = Color(0, 0, 0, 0)
+shadow_size = 5
+shadow_offset = Vector2(3, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2tt1f"]
+bg_color = Color(0.7458915, 0, 0.18912917, 1)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_js8o6"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jjrjl"]
+bg_color = Color(1, 0.060000002, 0.4203332, 0.21960784)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_m8npq"]
+bg_color = Color(1, 0.05882353, 0.41960785, 0.21960784)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_m004j"]
+bg_color = Color(1, 0.05882353, 0.41960785, 0.21960784)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[node name="paulinho" type="Node2D" unique_id=1449804089]
+
+[node name="wellingthon" type="AnimatedSprite2D" parent="." unique_id=804791951]
+position = Vector2(480.8889, 270.5)
+scale = Vector2(0.49907407, 0.49907407)
+sprite_frames = SubResource("SpriteFrames_3odtm")
+animation = &"neutro"
+frame_progress = 0.70945746
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1232515071]
+position = Vector2(480.50003, 274.5)
+scale = Vector2(0.49947917, 0.49166667)
+texture = ExtResource("1_iopmg")
+
+[node name="Control" type="Control" parent="." unique_id=184126800]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_4i52b")
+
+[node name="ProgressBar" type="ProgressBar" parent="Control" unique_id=1369072380]
+layout_mode = 0
+offset_left = 8.999998
+offset_top = 509.99994
+offset_right = 538.14276
+offset_bottom = 564.1095
+rotation = -1.5683273
+scale = Vector2(0.61291164, 0.61291164)
+theme_override_styles/background = SubResource("StyleBoxFlat_v7fqu")
+theme_override_styles/fill = SubResource("StyleBoxFlat_2tt1f")
+min_value = 50.0
+max_value = 50.0
+value = 50.0
+show_percentage = false
+
+[node name="PanelContainer" type="PanelContainer" parent="Control" unique_id=157822035]
+layout_mode = 0
+offset_left = 295.99997
+offset_top = 372.6604
+offset_right = 948.6748
+offset_bottom = 514.6604
+scale = Vector2(0.8564755, 1.0164762)
+theme_override_styles/panel = SubResource("StyleBoxFlat_js8o6")
+
+[node name="MarginContainer" type="MarginContainer" parent="Control/PanelContainer" unique_id=1674332747]
+layout_mode = 2
+theme_override_constants/margin_left = 50
+theme_override_constants/margin_top = 0
+theme_override_constants/margin_right = 50
+theme_override_constants/margin_bottom = 5
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control/PanelContainer/MarginContainer" unique_id=706448003]
+layout_mode = 2
+theme_override_constants/separation = 10
+alignment = 1
+
+[node name="Label" type="Label" parent="Control/PanelContainer/MarginContainer/VBoxContainer" unique_id=600777047]
+layout_mode = 2
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.5529412)
+theme_override_constants/paragraph_spacing = 6
+text = " Oi"
+text_direction = 1
+
+[node name="escolha1" type="Button" parent="Control/PanelContainer/MarginContainer/VBoxContainer" unique_id=1197382734]
+layout_mode = 2
+offset_transform_enabled = true
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_jjrjl")
+text = "oi
+"
+autowrap_mode = 3
+icon_alignment = 1
+
+[node name="escolha2" type="Button" parent="Control/PanelContainer/MarginContainer/VBoxContainer" unique_id=1266164327]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_m8npq")
+text = "oi2
+"
+autowrap_mode = 3
+
+[node name="escolha3" type="Button" parent="Control/PanelContainer/MarginContainer/VBoxContainer" unique_id=707830684]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_m004j")
+text = "oi 3
+"
+autowrap_mode = 3
+
+[node name="paulinpequeno" type="Sprite2D" parent="." unique_id=1466544650]
+position = Vector2(221.00002, 446.00003)
+scale = Vector2(0.24939963, 0.24939963)
+texture = ExtResource("8_blxpa")
+
+[node name="wellingpequeno" type="Sprite2D" parent="." unique_id=132702399]
+position = Vector2(225, 446.00003)
+scale = Vector2(0.26851243, 0.26851243)
+texture = ExtResource("9_56lgo")

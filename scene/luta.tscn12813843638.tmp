@@ -1,0 +1,155 @@
+[gd_scene format=3 uid="uid://biq6pinq6qxgm"]
+
+[ext_resource type="Texture2D" uid="uid://bslxqrghudfsu" path="res://img/Paulinho.png" id="1_3es8h"]
+[ext_resource type="Script" uid="uid://dhls0y6w8kad7" path="res://script/luta.gd" id="1_7x0kj"]
+[ext_resource type="Texture2D" uid="uid://g2m78ii0rwwc" path="res://img/Wellingthon.png" id="2_7x0kj"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3odtm"]
+size = Vector2(965, 69)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bjecj"]
+atlas = ExtResource("1_3es8h")
+region = Rect2(11200, 0, 2800, 2800)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5wln7"]
+atlas = ExtResource("1_3es8h")
+region = Rect2(2800, 0, 2800, 2800)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rcoa2"]
+atlas = ExtResource("1_3es8h")
+region = Rect2(5600, 0, 2800, 2800)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2rxqh"]
+atlas = ExtResource("1_3es8h")
+region = Rect2(8400, 0, 2800, 2800)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vuwyb"]
+atlas = ExtResource("1_3es8h")
+region = Rect2(0, 0, 2800, 2800)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_3odtm"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bjecj")
+}],
+"loop": 1,
+"name": &"abaixado",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5wln7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rcoa2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2rxqh")
+}],
+"loop": 1,
+"name": &"andando",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vuwyb")
+}],
+"loop": 1,
+"name": &"ataque",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_3odtm"]
+radius = 91.88392
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wskb8"]
+atlas = ExtResource("2_7x0kj")
+region = Rect2(1120, 0, 280, 280)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qw3b0"]
+atlas = ExtResource("2_7x0kj")
+region = Rect2(280, 0, 280, 280)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0tu77"]
+atlas = ExtResource("2_7x0kj")
+region = Rect2(560, 0, 280, 280)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r507h"]
+atlas = ExtResource("2_7x0kj")
+region = Rect2(840, 0, 280, 280)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_da6ui"]
+atlas = ExtResource("2_7x0kj")
+region = Rect2(0, 0, 280, 280)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_2wts0"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wskb8")
+}],
+"loop": 1,
+"name": &"abaixado",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qw3b0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0tu77")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r507h")
+}],
+"loop": 1,
+"name": &"andando",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_da6ui")
+}],
+"loop": 1,
+"name": &"ataque",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_2wts0"]
+
+[node name="luta" type="Node2D" unique_id=2032656347]
+script = ExtResource("1_7x0kj")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1596402576]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1459405319]
+position = Vector2(485, 505)
+shape = SubResource("RectangleShape2D_3odtm")
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=675282329]
+position = Vector2(0, -41)
+
+[node name="paulinho" type="AnimatedSprite2D" parent="CharacterBody2D" unique_id=844969766]
+position = Vector2(98, 450)
+scale = Vector2(0.066535406, 0.066535406)
+sprite_frames = SubResource("SpriteFrames_3odtm")
+animation = &"ataque"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=1694476387]
+position = Vector2(84.00001, 449.00003)
+scale = Vector2(0.3265474, 0.8465475)
+shape = SubResource("CircleShape2D_3odtm")
+
+[node name="CharacterBody2D2" type="CharacterBody2D" parent="." unique_id=1380313569]
+position = Vector2(219.00002, 412.00003)
+scale = Vector2(0.718443, 0.718443)
+
+[node name="wellin" type="AnimatedSprite2D" parent="CharacterBody2D2" unique_id=575945581]
+sprite_frames = SubResource("SpriteFrames_2wts0")
+animation = &"ataque"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D2" unique_id=1605210855]
+position = Vector2(-16, 0)
+scale = Vector2(5.079998, 12.959999)
+shape = SubResource("CircleShape2D_2wts0")

@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://dwvr6e033jks6"]
+
+[ext_resource type="Script" uid="uid://d030eqojm4mra" path="res://script/menu.gd" id="1_e5g8k"]
+[ext_resource type="Texture2D" uid="uid://ccv4o8iq8kkgf" path="res://img/12 Sem Título_20260813172555.png" id="1_vi6sp"]
+[ext_resource type="Texture2D" uid="uid://e6cw6ohcary5" path="res://img/13 Sem Título_20260813145253.png" id="2_1qlln"]
+[ext_resource type="Texture2D" uid="uid://dc46dk50rajqf" path="res://img/13 Sem Título_20260813145247.png" id="3_wd6lm"]
+[ext_resource type="Texture2D" uid="uid://bmkuvetwihpy4" path="res://img/13 Sem Título_20260813183918 (1).png" id="4_nuiae"]
+[ext_resource type="Texture2D" uid="uid://dakapjbqjfqyi" path="res://img/13 Sem Título_20260813185757 (1).png" id="6_pb5j1"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8hxod"]
+bg_color = Color(1, 0.060000002, 0.4203332, 0)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[node name="menu" type="Node2D" unique_id=2109739411]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=136212704]
+position = Vector2(476.00003, 270.49997)
+scale = Vector2(0.50416666, 0.49907407)
+texture = ExtResource("1_vi6sp")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1188125838]
+offset_right = 40.0
+offset_bottom = 40.0
+scale = Vector2(23.96, 13.32)
+color = Color(1, 0.6, 0.6, 0.54901963)
+
+[node name="welling" type="Sprite2D" parent="." unique_id=1039199528]
+position = Vector2(223.00005, 390.00003)
+scale = Vector2(0.55991465, 0.55991465)
+texture = ExtResource("2_1qlln")
+
+[node name="paulin" type="Sprite2D" parent="." unique_id=81965391]
+modulate = Color(0.91, 0.82324666, 0.7917, 1)
+position = Vector2(66, 390.00003)
+scale = Vector2(0.5677868, 0.5677868)
+texture = ExtResource("3_wd6lm")
+
+[node name="logo" type="Sprite2D" parent="." unique_id=1338200958]
+position = Vector2(444.00003, 165)
+scale = Vector2(0.1817494, 0.1817494)
+texture = ExtResource("4_nuiae")
+
+[node name="Control" type="Control" parent="." unique_id=1713633782]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_e5g8k")
+
+[node name="escolha3" type="Button" parent="Control" unique_id=956207947]
+layout_mode = 0
+offset_left = 250.0
+offset_top = 227.0
+offset_right = 2202.0
+offset_bottom = 1307.0
+scale = Vector2(0.1980631, 0.24172941)
+theme_override_styles/normal = SubResource("StyleBoxFlat_8hxod")
+text = "oi 3
+"
+icon = ExtResource("6_pb5j1")
+flat = true

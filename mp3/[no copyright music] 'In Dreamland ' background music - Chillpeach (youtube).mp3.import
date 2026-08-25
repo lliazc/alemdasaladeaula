@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://mqanf22w1pcu"
+path="res://.godot/imported/[no copyright music] 'In Dreamland ' background music - Chillpeach (youtube).mp3-8649a4f2675f9a4f35d2283063a4d07b.mp3str"
+
+[deps]
+
+source_file="res://mp3/[no copyright music] 'In Dreamland ' background music - Chillpeach (youtube).mp3"
+dest_files=["res://.godot/imported/[no copyright music] 'In Dreamland ' background music - Chillpeach (youtube).mp3-8649a4f2675f9a4f35d2283063a4d07b.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

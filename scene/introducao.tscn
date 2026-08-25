@@ -1,0 +1,93 @@
+[gd_scene format=3 uid="uid://c3wpu4babpy26"]
+
+[ext_resource type="Script" uid="uid://ksqxwqqxq6ta" path="res://script/introducao.gd" id="1_2nb72"]
+[ext_resource type="Texture2D" uid="uid://bjsqlexx8sdho" path="res://img/13 Sem Título_20260813164445.png" id="1_jfyt4"]
+
+[sub_resource type="Animation" id="Animation_2nb72"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Label:theme_override_colors/font_color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0, 0, 0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("ColorRect:color")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_1wmrg"]
+resource_name = "start"
+length = 5.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Label:theme_override_colors/font_color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2.1666667, 4.866667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(0, 0, 0, 0), Color(0, 0, 0, 1), Color(0, 0, 0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("ColorRect:color")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(2.1666667, 4.837941),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(0, 0, 0, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_kpxff"]
+_data = {
+&"RESET": SubResource("Animation_2nb72"),
+&"start": SubResource("Animation_1wmrg")
+}
+
+[node name="cutscene" type="Node2D" unique_id=146700449]
+script = ExtResource("1_2nb72")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=218009543]
+visible = false
+position = Vector2(483.6839, 273.22842)
+scale = Vector2(0.50137097, 0.49402142)
+texture = ExtResource("1_jfyt4")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1300836406]
+offset_right = 969.0
+offset_bottom = 536.0
+
+[node name="Label" type="Label" parent="." unique_id=1925371310]
+offset_left = 42.0
+offset_top = 174.0
+offset_right = 926.0
+offset_bottom = 376.0
+theme_override_colors/font_color = Color(0, 0, 0, 0)
+theme_override_font_sizes/font_size = 30
+text = "Era só mais um dia indo almoçar
+no seu restaurante favorito... "
+horizontal_alignment = 1
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=573824796]
+libraries/ = SubResource("AnimationLibrary_kpxff")
+autoplay = &"start"

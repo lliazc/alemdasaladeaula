@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://biq6pinq6qxgm"]
+
+[ext_resource type="Texture2D" uid="uid://dhro32qyk8rgb" path="res://img/12 Sem Título_20260813105134.png" id="1_7x0kj"]
+[ext_resource type="Texture2D" uid="uid://dhgfbcnpgakvs" path="res://img/12 Sem Título_20260813105142.png" id="2_bjecj"]
+[ext_resource type="AudioStream" uid="uid://c782dpkaeb31" path="res://mp3/Aviso sonoro de censura piii - Blog do Esmael TV (youtube).mp3" id="3_5wln7"]
+[ext_resource type="Texture2D" uid="uid://bg3tydmuoa184" path="res://img/12 Sem Título_20260813110441.png" id="3_rcoa2"]
+[ext_resource type="Texture2D" uid="uid://55j8r14vj4ei" path="res://img/12 Sem Título_20260813110517.png" id="4_2rxqh"]
+[ext_resource type="Script" uid="uid://drumix1k053us" path="res://script/final.gd" id="4_5wln7"]
+[ext_resource type="VideoStream" uid="uid://j7ooh6l3immd" path="res://YTDown.com_YouTube_Atomic-Explosion-Meme_Media_WEEM2Qc9sUg_002_720p.ogv" id="4_bjecj"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_fdnvp"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_7x0kj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_bjecj")
+}],
+"loop": 1,
+"name": &"bravo",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_rcoa2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_2rxqh")
+}],
+"loop": 1,
+"name": &"paulinbravo",
+"speed": 5.0
+}]
+
+[node name="explosão" type="Node2D" unique_id=511919071]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=240590249]
+position = Vector2(755, 265)
+scale = Vector2(0.78952855, 0.7731481)
+sprite_frames = SubResource("SpriteFrames_fdnvp")
+animation = &"paulinbravo"
+frame_progress = 0.38762936
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1453215117]
+stream = ExtResource("3_5wln7")
+autoplay = true
+
+[node name="Control" type="Control" parent="." unique_id=1553229130]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("4_5wln7")
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="Control" unique_id=619569862]
+layout_mode = 0
+offset_right = 1280.0
+offset_bottom = 720.0
+stream = ExtResource("4_bjecj")
+volume_db = -6.19

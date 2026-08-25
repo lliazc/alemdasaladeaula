@@ -1,0 +1,72 @@
+[gd_scene format=3 uid="uid://d11at4i13txkk"]
+
+[ext_resource type="Script" uid="uid://bv41w23hlrnf7" path="res://script/select.gd" id="1_2t17c"]
+[ext_resource type="Texture2D" uid="uid://ccv4o8iq8kkgf" path="res://img/12 Sem Título_20260813172555.png" id="1_eunbn"]
+[ext_resource type="Texture2D" uid="uid://e6cw6ohcary5" path="res://img/13 Sem Título_20260813145253.png" id="2_qg0qg"]
+[ext_resource type="Texture2D" uid="uid://dc46dk50rajqf" path="res://img/13 Sem Título_20260813145247.png" id="3_eunbn"]
+
+[node name="select" type="Node2D" unique_id=1134147135]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=664160613]
+position = Vector2(482.50003, 273)
+scale = Vector2(0.5078125, 0.50370365)
+texture = ExtResource("1_eunbn")
+
+[node name="Control" type="Control" parent="." unique_id=1860902204]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_2t17c")
+
+[node name="wellingt" type="Button" parent="Control" unique_id=606347648]
+layout_mode = 0
+offset_left = 100.0
+offset_top = 187.0
+offset_right = 449.0
+offset_bottom = 561.0
+icon = ExtResource("2_qg0qg")
+flat = true
+icon_alignment = 1
+expand_icon = true
+
+[node name="Label" type="Label" parent="Control/wellingt" unique_id=256122946]
+layout_mode = 0
+offset_left = 106.0
+offset_top = -9.0
+offset_right = 236.0
+offset_bottom = 26.0
+theme_override_colors/font_color = Color(0.02, 0.02, 0.02, 1)
+theme_override_font_sizes/font_size = 25
+text = "Wellington"
+
+[node name="paulin" type="Button" parent="Control" unique_id=1073590109]
+layout_mode = 0
+offset_left = 516.0
+offset_top = 161.0
+offset_right = 898.0
+offset_bottom = 564.0
+icon = ExtResource("3_eunbn")
+flat = true
+icon_alignment = 1
+expand_icon = true
+
+[node name="Label" type="Label" parent="Control/paulin" unique_id=268475452]
+layout_mode = 0
+offset_left = 124.0
+offset_top = 5.0
+offset_right = 254.0
+offset_bottom = 40.0
+theme_override_colors/font_color = Color(0.02, 0.02, 0.02, 1)
+theme_override_font_sizes/font_size = 25
+text = "Paulinho"
+
+[node name="Label" type="Label" parent="." unique_id=1936979137]
+offset_left = 320.0
+offset_top = 98.0
+offset_right = 628.0
+offset_bottom = 126.0
+theme_override_colors/font_color = Color(0.9856667, 1, 0.13999999, 1)
+theme_override_colors/font_shadow_color = Color(0.11, 0.11, 0.11, 0.54509807)
+theme_override_font_sizes/font_size = 20
+text = "Escolha com quem deseja jogar:"
